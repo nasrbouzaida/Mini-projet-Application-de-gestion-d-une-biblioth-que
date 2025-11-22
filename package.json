@@ -1,0 +1,17 @@
+{
+  "name": "gestion-bibliotheque",
+  "version": "1.0.0",
+  "description": "Mini-projet : Application de gestion d'une bibliothèque avec MongoDB, Node.js et Express.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["mongodb", "express", "node", "crud"],
+  "author": "Ton Nom",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.19.2",
+    "mongoose": "^8.6.3"
+  }
+}
