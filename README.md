@@ -52,5 +52,4 @@ Utilise Postman :
 - Authentification JWT.
 
 ## Auteurs
-- Ton Nom
-- Basé sur le document PDF fourni.
+- ## NASR BOUZAIDA
