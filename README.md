@@ -52,4 +52,5 @@ Utilise Postman :
 - Authentification JWT.
 
 ## Auteurs
-- ## NASR BOUZAIDA
+- NASR BOUZAIDA
+
